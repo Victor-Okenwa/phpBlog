@@ -1,0 +1,176 @@
+@import url(./families.css);
+@import url(./all.css);
+* {
+  padding: 0;
+  margin: 0;
+  font-family: var(--Oswald);
+}
+
+*::-moz-selection {
+  background: #ff652f;
+  color: snow;
+}
+
+*::selection {
+  background: #ff652f;
+  color: snow;
+}
+
+body {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Globals */
+a {
+  text-decoration: none;
+}
+
+ul li {
+  list-style-type: none !important;
+}
+
+input {
+  outline: none;
+}
+
+/* Globals */
+body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+.wrapper {
+  background: #fff;
+  width: 450px;
+  border-radius: 16px;
+  -webkit-box-shadow: 0 0 128px rgba(0, 0, 0, 0.1), 0 32px 64px -48px rgba(0, 0, 0, 0.5);
+          box-shadow: 0 0 128px rgba(0, 0, 0, 0.1), 0 32px 64px -48px rgba(0, 0, 0, 0.5);
+}
+
+.form {
+  padding: 25px 30px;
+}
+
+.form form .error-txt {
+  color: #721c24;
+  background: #f8d7da;
+  padding: 8px 10px;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 1px solid #f5c6cb;
+  display: none;
+}
+
+form .success-txt {
+  background: greenyellow;
+}
+
+.form form .name-details {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+form .name-details .field:first-child {
+  margin-right: 50px;
+}
+
+.form form .field {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.form form .input input {
+  height: 40px;
+  width: 100%;
+  font-size: 16px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form form .field input {
+  outline: none;
+}
+
+.form form .field i {
+  position: absolute;
+  right: 9px;
+  top: 70%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  cursor: pointer;
+  color: #ccc;
+}
+
+.form form .field i.active::before {
+  color: #333;
+  content: '\f070';
+}
+
+.form form .image input {
+  font-size: 17px;
+}
+
+.field #password {
+  padding: 0px 30px !important;
+}
+
+.form form .button input {
+  margin-top: 13px;
+  height: 45px;
+  border: none;
+  font-size: 17px;
+  font-weight: 400;
+  background: #333;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form .link {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 17px;
+}
+
+.form .link a {
+  color: #333;
+  text-decoration: none;
+}
+
+.form .link a:hover {
+  text-decoration: underline;
+}
+
+.field .input-grp {
+  position: relative;
+}
+
+.field .input-grp .checker {
+  position: absolute;
+  height: 26px;
+  width: 10%;
+  font-size: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,15 @@
+form .field i {
+    position: absolute;
+    right: 9px;
+    top: 70%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #ccc;
+}
+
+form .field i.active::before {
+    color: #333;
+    content: '\f070';
+
+    background-color: rgba(46, 46, 46, 0.151);
+}
